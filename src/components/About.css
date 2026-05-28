@@ -57,6 +57,20 @@
   line-height: 1.65;
 }
 
+@media (max-width: 700px) {
+  .about__text p {
+    font-size: 1.05rem;
+  }
+
+  .feature h3 {
+    font-size: 0.85rem;
+  }
+
+  .feature p {
+    font-size: 0.9rem;
+  }
+}
+
 @media (max-width: 860px) {
   .about__grid {
     grid-template-columns: 1fr;

@@ -88,6 +88,16 @@ section {
   letter-spacing: 0.15em;
 }
 
+@media (max-width: 700px) {
+  body {
+    font-size: 16px;
+  }
+
+  .section-title {
+    font-size: clamp(1.4rem, 7vw, 1.9rem);
+  }
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar {
   width: 6px;

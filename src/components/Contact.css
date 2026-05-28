@@ -109,6 +109,24 @@
   display: flex;
 }
 
+@media (max-width: 700px) {
+  .contact__item p {
+    font-size: 1rem;
+  }
+
+  .contact__phone {
+    font-size: 1.15rem;
+  }
+
+  .contact__link {
+    font-size: 0.9rem;
+  }
+
+  .contact__item h3 {
+    font-size: 0.75rem;
+  }
+}
+
 @media (max-width: 860px) {
   .contact__grid {
     grid-template-columns: 1fr;

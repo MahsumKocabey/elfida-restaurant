@@ -120,6 +120,17 @@
   animation: scrollDot 2s ease-in-out infinite;
 }
 
+@media (max-width: 700px) {
+  .hero__tagline {
+    font-size: clamp(1.1rem, 4.5vw, 1.3rem);
+  }
+
+  .btn {
+    padding: 12px 28px;
+    font-size: 0.78rem;
+  }
+}
+
 @keyframes scrollBounce {
   0%, 100% { opacity: 0.6; }
   50% { opacity: 1; }
