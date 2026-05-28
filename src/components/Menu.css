@@ -1,0 +1,73 @@
+.menu-section {
+  background-color: var(--black);
+}
+
+.menu__tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 40px;
+  border: 1px solid rgba(201, 168, 76, 0.3);
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.menu__tab {
+  padding: 14px 40px;
+  font-family: 'Cinzel', serif;
+  font-size: 0.88rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: transparent;
+  color: var(--text-muted);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.menu__tab + .menu__tab {
+  border-left: 1px solid rgba(201, 168, 76, 0.3);
+}
+
+.menu__tab--active {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.menu__tab:not(.menu__tab--active):hover {
+  color: var(--gold);
+  background: rgba(201, 168, 76, 0.06);
+}
+
+.menu__display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.menu__img {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 2px;
+  border: 1px solid rgba(201, 168, 76, 0.15);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+  transition: opacity 0.3s ease;
+}
+
+.menu__actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+@media (max-width: 500px) {
+  .menu__tab {
+    padding: 12px 20px;
+    font-size: 0.68rem;
+  }
+}

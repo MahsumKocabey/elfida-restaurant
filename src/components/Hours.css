@@ -1,0 +1,102 @@
+.hours-section {
+  background: var(--black-soft);
+  border-top: 1px solid rgba(201, 168, 76, 0.15);
+  border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+.hours__container {
+  max-width: 600px;
+}
+
+.hours__card {
+  background: var(--black-card);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-radius: 2px;
+  padding: 40px 48px;
+}
+
+.hours__status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Cinzel', serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+.hours__status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4caf50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.6);
+  flex-shrink: 0;
+}
+
+.hours__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.hours__row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 1.1rem;
+  color: var(--cream);
+  opacity: 0.75;
+}
+
+.hours__row--today {
+  opacity: 1;
+  color: var(--gold-light);
+}
+
+.hours__row--today .hours__day {
+  font-weight: 600;
+}
+
+.hours__day {
+  font-family: 'Cinzel', serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.08em;
+  min-width: 120px;
+}
+
+.hours__dots {
+  flex: 1;
+  border-bottom: 1px dotted rgba(201, 168, 76, 0.25);
+  margin-bottom: 4px;
+}
+
+.hours__time {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  white-space: nowrap;
+}
+
+.hours__note {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  text-align: center;
+  font-style: italic;
+  border-top: 1px solid rgba(201, 168, 76, 0.1);
+  padding-top: 20px;
+}
+
+@media (max-width: 500px) {
+  .hours__card {
+    padding: 28px 24px;
+  }
+
+  .hours__day {
+    min-width: 90px;
+  }
+}
